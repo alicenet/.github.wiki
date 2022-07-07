@@ -19,12 +19,14 @@ All repositories in [alicenet](https://github.com/alicenet):
 - **SHOULD** have branch protection on the `main` branch such that a code review and CI completion gates merges.
 - **SHOULD** only allow for squash-merging to maintain a clean history.
 - **SHOULD** have the organizational [CONTRIBUTING](https://github.com/alicenet/.github/blob/main/CONTRIBUTING.md) file.
+- **SHOULD** automatically delete branches after successful merge.
 
 # Permissions
 
 - **MUST** have [@alicenet/core](https://github.com/orgs/alicenet/teams/core) with `Write` permissions.
 - **MUST** have [@alicenet/lead](https://github.com/orgs/alicenet/teams/lead) with `Maintain` permissions.
 - All contributors **MUST** have [Two-Factor Authentication](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa).
+- **SHOULD** have [CODEOWNERS](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners) defined with all users/groups needed for Pull Request sign-off.
 
 # Security
 
