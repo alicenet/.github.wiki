@@ -8,10 +8,10 @@ Welcome to the alicenet organization wiki!
 
 # Languages and Tooling
 
-- [[Guidelines for Go|language-go]]
-- [[Guidelines for Node|language-node]]
-- [[Guidelines for Solidity|language-solidity]]
-- [[Guidelines for Terraform|language-terraform]]
+- [[Guidelines for Go|guidelines-for-go]]
+- [[Guidelines for Node|guidelines-for-node]]
+- [[Guidelines for Solidity|guidelines-for-solidity]]
+- [[Guidelines for Terraform|guidelines-for-terraform]]
 
 # Learning
 
