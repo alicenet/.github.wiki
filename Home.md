@@ -26,4 +26,5 @@ Welcome to the alicenet organization wiki!
 - [[Learning Node|learning-node]]
 - [[Learning Solidity|learning-solidity]]
 - [[Learning Terraform|learning-terraform]]
+- [[Learning Protobuf|learning-protobuf]]
 - [[Learning Blockchain|learning-blockchain]]
