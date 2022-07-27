@@ -1,6 +1,6 @@
 # Version
 
-Each repository can maintain its own version of the Protobuf toolchain. Whatever is specified in the root `buf.*` files are considered canonical for that repository.
+Each repository can maintain its own version of the [Protobuf](https://developers.google.com/protocol-buffers) toolchain. Whatever is specified in the root `buf.*` files are considered canonical for that repository.
 
 # Tooling
 
