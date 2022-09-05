@@ -4,7 +4,7 @@ AliceNet relies on [Go](https://go.dev/) for the backend of all services. This p
 
 [A Tour of Go](https://go.dev/tour/welcome/1) is the best first look at the language.
 
-After you've gotten a good handle on the basics, [Effective Go](https://go.dev/doc/effective_go) will start teaching you the idiomatic way of working with Go.
+After you've gotten a good handle on the basics, [Effective Go](https://go.dev/doc/effective_go) will start teaching you the idiomatic way of working with Go. [Dave Cheney's Practical Go](https://dave.cheney.net/practical-go/presentations/qcon-china.html#_introduction) is a great read as well to put these into practice.
 
 # Tooling
 
