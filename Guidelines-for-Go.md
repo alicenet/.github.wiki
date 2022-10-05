@@ -24,6 +24,10 @@ Reporting via [codecov.io](https://app.codecov.io/) with a badge on the `README.
 
 Go services should be packaged via [Docker](https://www.docker.com/) utilizing multi-stage builds and [distroless containers](https://github.com/GoogleContainerTools/distroless).
 
+# Documentation
+
+Documenting go code should follow [standard godoc conventions](https://go.dev/blog/godoc).
+
 # Continuous Integration
 
 Continuous Integration is performed with [GitHub Actions](https://github.com/features/actions).
