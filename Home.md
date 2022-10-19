@@ -29,3 +29,8 @@ Welcome to the alicenet organization wiki!
 - [[Learning Terraform|learning-terraform]]
 - [[Learning Protobuf|learning-protobuf]]
 - [[Learning Blockchain|learning-blockchain]]
+
+# Docs
+
+- [[Survey Articles|survey-articles]]
+- [[Technical Articles|technical-articles]]
