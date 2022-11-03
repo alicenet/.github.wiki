@@ -6,6 +6,7 @@ Welcome to the alicenet organization wiki!
 - [[Pull Request Guidelines|pull-request-guidelines]]
 - [[Readability Guidelines|readability-guidelines]]
 - [[Documentation Guidelines|documentation-guidelines]]
+- [[Project Management Guidelines|project-management-guidelines]]
 
 # Languages and Tooling
 
